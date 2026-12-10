@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 190" role="img" aria-labelledby="t d">
+<title id="t">Stack subtraction preserves order</title><desc id="d">Read top first. After pushes the stack is 2, 7, 12. Subtract yields 5, 12, and subtract again yields 7.</desc>
+<rect x="1" y="1" width="588" height="188" rx="14" fill="#f0f5ff" stroke="#49628b"/>
+<g font-family="system-ui,sans-serif" font-size="22" text-anchor="middle" fill="#162839">
+<text x="295" y="42">Top of stack is at the left</text>
+<text x="93" y="95">[2, 7, 12]</text><text x="194" y="95">→</text>
+<text x="295" y="95">[5, 12]</text><text x="397" y="95">→</text><text x="495" y="95">[7]</text>
+<text x="295" y="151">Pop right first; compute left − right.</text>
+</g></svg>

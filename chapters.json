@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Start here",
+    "file": "chapters/start.md",
+    "part": "Guide"
+  },
+  {
+    "title": "01 · Types and Terms",
+    "file": "chapters/01.md",
+    "part": "I · Basics"
+  },
+  {
+    "title": "02 · Programs and Theorems",
+    "file": "chapters/02.md",
+    "part": "I · Basics"
+  },
+  {
+    "title": "03 · Backward Proofs",
+    "file": "chapters/03.md",
+    "part": "I · Basics"
+  },
+  {
+    "title": "04 · Forward Proofs",
+    "file": "chapters/04.md",
+    "part": "I · Basics"
+  },
+  {
+    "title": "05 · Functional Programming",
+    "file": "chapters/05.md",
+    "part": "II · Functional–Logic Programming"
+  },
+  {
+    "title": "06 · Inductive Predicates",
+    "file": "chapters/06.md",
+    "part": "II · Functional–Logic Programming"
+  },
+  {
+    "title": "07 · Effectful Programming",
+    "file": "chapters/07.md",
+    "part": "II · Functional–Logic Programming"
+  },
+  {
+    "title": "08 · Metaprogramming",
+    "file": "chapters/08.md",
+    "part": "II · Functional–Logic Programming"
+  },
+  {
+    "title": "09 · Operational Semantics",
+    "file": "chapters/09.md",
+    "part": "III · Program Semantics"
+  },
+  {
+    "title": "10 · Hoare Logic",
+    "file": "chapters/10.md",
+    "part": "III · Program Semantics"
+  },
+  {
+    "title": "11 · Denotational Semantics",
+    "file": "chapters/11.md",
+    "part": "III · Program Semantics"
+  },
+  {
+    "title": "12 · Logical Foundations of Mathematics",
+    "file": "chapters/12.md",
+    "part": "IV · Mathematics"
+  },
+  {
+    "title": "13 · Basic Mathematical Structures",
+    "file": "chapters/13.md",
+    "part": "IV · Mathematics"
+  },
+  {
+    "title": "14 · Rational and Real Numbers",
+    "file": "chapters/14.md",
+    "part": "IV · Mathematics"
+  }
+]
