@@ -1,6 +1,6 @@
 # Start here
 
-This companion follows the four parts of the authors’ [2026 Desktop Edition](https://github.com/lean-forward/logical_verification_2026/tree/460f6be0846eefc3d9441e4e48d75753fcfe1709). Keep the original nearby for its definitions, exercises, and bibliography. The examples and questions here are different.
+This companion follows the four parts of the authors’ [2026 Desktop Edition](https://github.com/lean-forward/logical_verification_2026/tree/460f6be0846eefc3d9441e4e48d75753fcfe1709). Each chapter teaches its material on its own: definitions and inference rules, original Lean code with goal states, worked examples, exam traps and practice problems with full solutions. The original remains the reference for its own exercises and bibliography; the examples and questions here are different.
 
 ## How to study the four parts
 
